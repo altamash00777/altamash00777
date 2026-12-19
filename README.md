@@ -15,6 +15,11 @@ I enjoy working across the entire development lifecycle — from designing respo
 
 ---
 
+
+![Animated Profile GIF](https://camo.githubusercontent.com/766badbf72f980236a5a2eb90ad42913bcbb0ba9cd28b2db67b7d8a713bb4466/68747470733a2f2f692e70696e696d672e636f6d2f6f726967696e616c732f62332f32362f35312f62333236353137636438636134346239333961316265653431613766313033632e676966)
+
+
+
 ## 🛠️ Tech Stack & Tools
 
 ### 💻 Programming Languages
