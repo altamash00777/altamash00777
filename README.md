@@ -1,100 +1,137 @@
-# Hi, I'm Altamash Khan 👋
+ 
+# Hey there! 👋 I'm Altamash Khan
 
-### B.Tech CSE Student | Aspiring Software Engineer | Full-Stack & GenAI Developer
+### 💻 Full-Stack Developer | 🤖 Generative AI Enthusiast | 🚀 Problem Solver
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;MERN+Stack+Enthusiast;Generative+AI+Explorer;Java+%26+DSA+Learner;Building+Real+World+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Developer;MERN+Stack+Enthusiast;Generative+AI+Explorer;Java+%26+DSA+Learner;Building+Real+World+Projects)" alt="Typing SVG" />
-\</p>
+I’m a Computer Science Engineering student passionate about building **scalable web applications, intelligent AI-powered systems, and real-world software solutions.**
 
----
+I enjoy working across the entire development lifecycle — from designing responsive user interfaces to building secure backend APIs and integrating AI capabilities into applications.
 
-## 👨‍💻 About Me
-
-- 🎓 Pursuing B.Tech in Computer Science & Engineering.
-- 💻 Interested in Full-Stack Development, Generative AI and Software Engineering.
-- 🚀 Building practical projects using modern web technologies and AI.
-- 🧠 Strengthening Core Java, DSA and Computer Science Fundamentals.
-- 🔍 Exploring RAG, LLMs, embeddings and AI-powered applications.
-- 🎯 Focused on writing clean code and becoming placement-ready.
+- 🔭 Currently building Full-Stack and Generative AI projects.
+- 🌱 Learning **Advanced MERN Stack, Next.js, Java DSA, and RAG architectures.**
+- 🤖 Exploring LLMs, Vector Databases, Embeddings, and AI Agents.
+- 💡 Interested in building products that solve real-world problems.
+- 🎯 Goal: Become a skilled Software Engineer and Full-Stack Developer.
 
 ---
 
 ## 🛠️ Tech Stack & Tools
 
-### Programming Languages
+### 💻 Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,js,cpp&perline=4](https://skillicons.dev/icons?i=java,python,js,cpp\&perline=4)" alt="Java Python JavaScript C++" />
-\</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
-### Frontend Development
+### 🎨 Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs&perline=4](https://skillicons.dev/icons?i=html,css,react,nextjs\&perline=4)" alt="HTML CSS React Next.js" />
-\</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
-### Backend & Database
+### ⚙️ Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,fastapi&perline=4](https://skillicons.dev/icons?i=nodejs,express,mongodb,fastapi\&perline=4)" alt="Node.js Express MongoDB FastAPI" />
-\</p>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
 
-### Tools & Platforms
+### 🗄️ Databases & Authentication
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&perline=5](https://skillicons.dev/icons?i=git,github,vscode,postman,vercel\&perline=5)" alt="Git GitHub VS Code Postman Vercel" />
-\</p>
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Bcrypt](https://img.shields.io/badge/Bcrypt-338033?style=for-the-badge&logoColor=white)
+
+### 🤖 Generative AI & Machine Learning
+
+![Generative AI](https://img.shields.io/badge/Generative_AI-8E44AD?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-6C5CE7?style=for-the-badge)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white)
+![Voyage AI](https://img.shields.io/badge/Voyage_AI-222222?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-3776AB?style=for-the-badge)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge)
+
+**Concepts:** Large Language Models (LLMs), Prompt Engineering, Embeddings, Semantic Search, Vector Databases, Retrieval-Augmented Generation (RAG), AI Agents.
+
+### 🔧 Developer Tools & Deployment
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project             | Description                                                             | Technologies               |
-| ------------------- | ----------------------------------------------------------------------- | -------------------------- |
-| **MedCore HMS**     | Hospital Management System with Admin, Doctor and Receptionist portals. | MERN Stack                 |
-| **RAG PDF Chatbot** | Ask questions and get intelligent answers from uploaded PDF documents.  | Python, FastAPI, RAG, LLMs |
-| **KissanConnect**   | AI-powered agricultural platform designed to help farmers.              | MERN, AI, APIs             |
-| **NutriVision**     | Computer vision project using deep learning for food-related analysis.  | Python, YOLO11             |
+### 🧠 AI Knowledge Assistant
+**React • FastAPI • Voyage AI • ChromaDB • Groq**
 
----
+An AI-powered PDF question-answering application built using Retrieval-Augmented Generation.
 
-## 📚 Currently Learning
+- Upload and process PDF documents.
+- Generate semantic embeddings using Voyage AI.
+- Store and retrieve vectors using ChromaDB.
+- Generate context-aware answers using Groq LLMs.
+- Retrieve relevant document sources with answers.
 
-- Full-Stack Development: MERN Stack and Next.js.
-- Programming: Core Java and OOP.
-- Problem Solving: Data Structures & Algorithms using Java.
-- Generative AI: RAG, embeddings, vector databases and LLM integration.
-- CS Fundamentals: DBMS, Operating Systems and Computer Networks.
+### 🏥 MedCore – Hospital Management System
+**MongoDB • Express.js • React • Node.js**
+
+A MERN-based hospital management system with separate portals for administrators, receptionists, and doctors.
+
+- Role-based access control.
+- Doctor registration and approval.
+- Patient registration and appointment management.
+- Billing and hospital operations.
+
+### 🌾 KissanConnect
+**Full-Stack Development • Generative AI**
+
+An AI-powered agriculture-focused project developed for Smart India Hackathon 2026, focused on helping farmers with intelligent agricultural solutions.
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Altamash00777&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Altamash00777\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics" />
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Altamash00777&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Altamash00777\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=altamash00777&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">
-&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=Altamash00777&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Altamash00777\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
-\</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=altamash00777&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=altamash00777&theme=tokyonight&hide_border=true)
 
 ---
 
-## 🏆 GitHub Achievements
+## 🎯 Currently Focusing On
 
-\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=Altamash00777&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=Altamash00777\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" alt="GitHub Trophies" /> \</p>
+- Building production-ready MERN applications.
+- Learning Next.js and modern full-stack architecture.
+- Strengthening Core Java and Data Structures & Algorithms.
+- Building practical Generative AI applications.
+- Exploring advanced RAG pipelines and AI agent architectures.
+- Writing clean, maintainable, and scalable code.
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect!
 
-\<p align="center">   \<a href="mailto\:altamasn186\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail" />   \</a>   \<a href="[https://www.linkedin.com/in/mohd-altamash-khan-92a211349/](https://www.linkedin.com/in/mohd-altamash-khan-92a211349/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/Altamash00777](https://github.com/Altamash00777)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/altamash00777)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohd-altamash-khan-92a211349/)
+
+📧 Feel free to connect with me for collaboration, opportunities, and interesting tech discussions.
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Altamash00777&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=Altamash00777\&label=Profile%20Views\&color=blueviolet\&style=flat)" alt="Profile Views" />
-\</p>
+### 💬 "Building today what I imagine for tomorrow."
 
-\<h3 align="center">Building. Learning. Improving. Repeating. 🚀\</h3>
+⭐ Thanks for visiting my profile! 
