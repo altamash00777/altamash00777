@@ -1,5 +1,12 @@
- 
-# Hey there! 👋 I'm Altamash Khan
+ <!-- 
+# Hey there! 👋 I'm Altamash Khan -->
+
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,30&height=180&section=header&text=Mohd%20Altamash%20Khan&fontSize=38&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full%20Stack%20Developer%20%7C%20GenAI%20Enthusiast&descAlignY=55&descSize=18" width="100%" />
+
+</div>
 
 ### 💻 Full-Stack Developer | 🤖 Generative AI Enthusiast | 🚀 Problem Solver
 
